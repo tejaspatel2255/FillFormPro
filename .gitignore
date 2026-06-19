@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local Config Overrides
+config.ini
+
+# Offline Voice Models (Strictly ignore heavy models)
+data/models/vosk_model_small/
+data/models/vosk_model_medium/
+data/models/vosk_model_large/
+data/models/*.zip
+models/vosk_model_small/
+models/vosk_model_medium/
+models/vosk_model_large/
+models/*.zip
+
+# Patient Exports & Medical Receipts (Prevent PII leaks to GitHub)
+data/exports/*
+data/receipts/*
+!data/exports/.gitkeep
+!data/receipts/.gitkeep
+
+# IDEs & System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

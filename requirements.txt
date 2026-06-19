@@ -1,0 +1,21 @@
+# FormFill Pro - Dependency Requirements
+# Compatible with Python 3.10+ on Windows 10/11 and Linux (Ubuntu)
+
+# GUI Framework
+customtkinter>=5.2.2
+darkdetect>=0.8.0
+packaging>=24.0
+
+# Document & Receipt Generation
+reportlab>=4.2.2
+qrcode>=7.4.2
+pillow>=10.4.0
+
+# Offline Speech-to-Text
+vosk>=0.3.45
+pyaudio>=0.2.14
+
+# Calendar Picker Widget
+tkcalendar>=1.6.1
+
+

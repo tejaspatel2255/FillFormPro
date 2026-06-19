@@ -1,0 +1,85 @@
+[
+  {
+    "id": "full_name",
+    "label": "Full Name",
+    "type": "text",
+    "required": true
+  },
+  {
+    "id": "age",
+    "label": "Age",
+    "type": "number",
+    "required": true,
+    "min": 1,
+    "max": 120
+  },
+  {
+    "id": "gender",
+    "label": "Gender",
+    "type": "radio",
+    "required": true,
+    "choices": ["Male", "Female", "Other"]
+  },
+  {
+    "id": "blood_group",
+    "label": "Blood Group",
+    "type": "dropdown",
+    "required": true,
+    "choices": ["A+", "A-", "B+", "B-", "O+", "O-", "AB+", "AB-"]
+  },
+  {
+    "id": "aadhaar_number",
+    "label": "Aadhaar Number",
+    "type": "text",
+    "required": true,
+    "regex": "^\\d{12}$",
+    "error_message": "Must be exactly a 12-digit number"
+  },
+  {
+    "id": "contact_number",
+    "label": "Contact Number",
+    "type": "text",
+    "required": true,
+    "regex": "^\\d{10}$",
+    "error_message": "Must be a 10-digit mobile number"
+  },
+  {
+    "id": "address",
+    "label": "Address",
+    "type": "textarea",
+    "required": false
+  },
+  {
+    "id": "symptoms",
+    "label": "Symptoms",
+    "type": "textarea",
+    "required": false,
+    "voice_enabled": true
+  },
+  {
+    "id": "known_allergies",
+    "label": "Known Allergies",
+    "type": "checkbox",
+    "required": false,
+    "choices": ["Penicillin", "Sulfa", "Aspirin", "None"]
+  },
+  {
+    "id": "date_of_visit",
+    "label": "Date of Visit",
+    "type": "date",
+    "required": true,
+    "auto_fill": "today"
+  },
+  {
+    "id": "previous_visits",
+    "label": "Previous Visits",
+    "type": "number",
+    "required": false
+  },
+  {
+    "id": "referred_by",
+    "label": "Referred By",
+    "type": "text",
+    "required": false
+  }
+]
